@@ -27,11 +27,12 @@ There's nothing much to see, but you can go to `localhost:5000` in your browser 
 
 # Accounts needed
 (All of these are linked to Claire's personal account right now; she would prefer for them to be moved to accounts owned by the Accountability Counsel if they choose to move forward with this codebase.)
-* Firebase
 * Google Earth Engine
   * Personal email to use [code.earthengine.google.com/](https://code.earthengine.google.com/)
   * Service account for server-side authentication (I never got this working)
 * Google Maps API key
+* Firebase
+* Google Cloud Storage (I think?)
 
 # Misc things to note
 * The script in `download.py` currently saves Earth Engine images as tif files. According to [the documentation](https://developers.google.com/earth-engine/exporting), "You can export images from Earth Engine in GeoTIFF or TFRecord format." Unfortunately, Chrome and Firefox do not appear to support tif rendering (according to [this table](https://en.wikipedia.org/wiki/Comparison_of_web_browsers#Image_format_support); only Safari and Microsoft Edge do. _TLDR: if you're on a Mac, the images on AnalysisPage will not load unless you use **Safari**._
